@@ -1,6 +1,6 @@
 # Archive
 
-.m4b
+Revelation makes use of .m4b that are really Ubisoft's BigFile Game Data Archive format. 
 
 [From CoderJo] (https://gist.github.com/coderjo/86968bfd3c17e6f7c3ecffd76c3482fa)
 
