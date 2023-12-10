@@ -17,3 +17,5 @@ To faithfully recreate Myst 3 Exile and Myst 4 Revelation
 # Knowledge Base
 * [[Myst 3 File Reference]]
 * [[Myst 4 File Reference]]
+
+* Node Alignment Process
